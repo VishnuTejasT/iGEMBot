@@ -1,4 +1,4 @@
-# Stanford iGEM Discord Bot
+# Denmark iGEM Discord Bot
 
 A open source **Discord bot** for the Stanford iGEM team that answers **Synthetic Biology questions** using the Groq API and manages server channels.  
 
@@ -72,5 +72,7 @@ python main.py
   - Add environment variables in the Render Dashboard (DISCORD_TOKEN, GROQ_API_KEY, PORT).
 
 5) Deploy 🚀
+
+THIS WAS CREATED BY STANDFORD IGEM!
 
 
